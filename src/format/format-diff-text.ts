@@ -46,12 +46,6 @@ export function textFormat(results: ArtifactDiff[], options: FormatDiffOptions):
 				case "added":
 				case "updated":
 					return renderAddedOrUpdated(it, colorize);
-				/* istanbul ignore next */
-				/* v8 ignore next -- exhaustive switch, should never come here */
-				default: {
-					const _exhaustive: never = it.status;
-					return _exhaustive;
-				}
 			}
 		})
 		.join("\n\n");
